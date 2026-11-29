@@ -1,0 +1,21 @@
+1. Check current working directory
+pwd
+
+2. list files and check directory contents (including hidden files)
+ls -la
+
+3. Create test file and verify creation
+touch test_file.txt
+ls
+
+4. Copy the test file to a backup
+cp test_file.txt backup_file.txt
+
+5. Rename backup file
+mv backup_file.txt final_notes.txt
+
+6. Change file permissions to make it executable
+chmod +x command_log.txt
+
+7. Clean up temporary files
+rm test_file.txt
